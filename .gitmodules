@@ -1,0 +1,3 @@
+[submodule "NeuroMed-AI"]
+	path = NeuroMed-AI
+	url = https://github.com/jefrin0302/nero-med-ai.git
